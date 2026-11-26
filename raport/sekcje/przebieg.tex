@@ -1,1 +1,32 @@
-% Sekcję uzupełnia agent-redaktor.
+\section{Przebieg eksperymentu}
+
+Eksperyment trwał cztery iteracje, w każdej pracowało trzech niezależnych wykonawców.
+Punktem wyjścia była konstrukcja bazowa stopnia $25$ (ZWERYFIKOWANE).
+
+\paragraph{Iteracja 1.} Planista zauważył symetrię danych: zewnętrzny trójkąt przechodzi na swój obraz
+przez odwzorowanie liniowe $L(x,y)=(-y,x-y)$ rzędu $3$, a wewnętrzny przez $L^{-1}$. Zad.~1 wykluczyło
+stopnie $\le7$ (stw.~\ref{st:formy}, \ref{st:dl1} oraz bazy Gröbnera dla $(2,2)$, $(2,3)$, $(3,2)$; w
+przypadku $(2,2)$ jedyne rozwiązania leżą nad $\Q(\sqrt{-3})$). Zad.~2 znalazło rozwiązanie stopnia $9$
+$=3\cdot3$ (ZWERYFIKOWANE) i wykazało, że w klasie słów długości $2$ stopień $9$ jest najmniejszy.
+Zad.~3 losowało słowa z trzema czynnikami stopnia $2$, ale -- jak samo stwierdziło -- przeszukiwanie
+było w praktyce puste (ideały wymiaru $1$ ze składowymi zdegenerowanymi) i niczego nie rozstrzygnęło.
+
+\paragraph{Iteracja 2.} Wprowadzono redukcję stw.~\ref{st:red222} i układ (A), (B). Zad.~2 wykluczyło
+przypadki ly, yl, yy (baza Gröbnera $[1]$); przypadek ll nie zakończył się w $300$\,s. Zad.~1 przeszukało
+siatkę parametrów (23 przypadki, bez rozwiązania; to nie jest wynik ogólny). Zad.~3 niezależnie odtworzyło
+i spisało dowód $\deg F\ge8$.
+
+\paragraph{Iteracja 3.} Zad.~3 sprawdziło redukcję i normalizacje oraz powtórzyło przypadki yl i yy bez
+normalizacji (wynik $[1]$); dla ly bez normalizacji obliczenie przekroczyło limit czasu. Zad.~1
+wykazało, że liniowy układ (B) w przypadku ll ma rząd $6$ poza $V(\mu)\cup V(r^2+r+1)$, i wykluczyło
+$r=0$. Zad.~2 sprawdziło $121$ par $(s,r)$, $48$ wartości $r$ (przy wolnym $s$) i $6$ wartości $s$
+(przy wolnym $r$): za każdym razem baza Gröbnera wynosiła $[1]$. Nad $\mathrm{GF}(p)(r)$ otrzymano $[1]$
+dla dwóch liczb pierwszych. Pełna baza nad $\Q$ nie zakończyła się w limicie czasu.
+
+\paragraph{Iteracja 4.} Zad.~1 wyeliminowało (A), (B) liniowo i sprowadziło przypadek ll do znikania
+$15$ minorów $4\times4$; mianownik parametryzacji to $c\,r(r^2+r+1)^2\mu^2$, więc nie ma wymiernych
+włókien wyjątkowych poza zbadanym $r=0$. Dla $r\in\{\pm1,\pm2,\pm3,\pm\tfrac12\}$ rozwiązania leżą
+tylko nad ciałami kwadratowymi różnymi od $\Q$. Zad.~2 otrzymało modulo $p=32003$ i $p=65521$
+wielomian eliminacyjny $P(r)$ stopnia $18$ z czynnikiem $(r^2+r+1)^3$; wymierna rekonstrukcja jego
+pierwiastków liniowych jest niespójna między liczbami pierwszymi. Eliminacja nad $\Q$ nie zakończyła
+się w czasie. Zad.~3 spisało cały łańcuch dowodu i jawnie wskazało lukę: przypadek ll.

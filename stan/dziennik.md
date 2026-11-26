@@ -22,3 +22,7 @@ Stopień 9 jest ZWERYFIKOWANY (iter01/zad2), a deg ≥ 8 UDOWODNIONE (iter02/zad
 ## Iteracja 04 — plan
 
 Stopień 9 jest ZWERYFIKOWANY, a deg ≥ 8 UDOWODNIONE (przy JvdK). Redukcja i normalizacje dla (2,2,2) są sprawdzone, przypadki ly/yl/yy wykluczone, otwarty jest tylko przypadek ll. Wszystkie sprawdzone włókna ll są puste, ale pełne bazy Gröbnera nie kończyły się w czasie. Nowy pomysł: (A) jest liniowe w (g2,g1,g0), a (B) w 9 innych niewiadomych. Podwójna eliminacja liniowa daje układ minorów 4×4 w 6 zmiennych (s,r,μ,t1,t2,t3). Zad1 rozstrzyga go nad Q(r) z certyfikatem i analizą mianowników. Zad2 niezależnie szuka wielomianu eliminacyjnego P(r) i sprawdza włókna nad jego wymiernymi pierwiastkami. Zad3 spisuje i krytycznie sprawdza cały łańcuch dowodu deg ≥ 9 dla raportu, z jawnie zaznaczoną luką ll. To prawdopodobnie ostatnia iteracja obliczeniowa, więc wszystkie trzy zadania celują w zamknięcie pytania „8 czy 9”.
+
+## Raport — wersja końcowa
+
+Napisano sekcje metody, przebiegu, wniosków, streszczenie i literaturę: stopień 9 jest ZWERYFIKOWANY, a deg ≥ 8 UDOWODNIONE (przy JvdK i lemacie o stopniu). Minimum 9 pozostaje HIPOTEZĄ, bo przypadek ll klasy (2,2,2) nie został rozstrzygnięty.

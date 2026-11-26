@@ -1,2 +1,104 @@
 \section{Metoda}
-Opis metody pojawi się po pierwszej iteracji.
+
+\subsection{Oznaczenia i fakty z literatury}
+Dla wielomianu $f$ jednej zmiennej piszemy $T_y(f)\colon(x,y)\mapsto(x,y+f(x))$ oraz
+$T_x(f)\colon(x,y)\mapsto(x+f(y),y)$ (odwzorowania trójkątne). Niech $\mathrm{Aff}$ oznacza grupę
+automorfizmów afinicznych, $J=\{(ax+b,\,cy+f(x)):ac\neq0\}$ grupę de Jonquières'a, a
+$B=\mathrm{Aff}\cap J$.
+
+\begin{twierdzenie}[Jung, van der Kulk; przyjęte z literatury \cite{Jung,vdK}]\label{tw:jvdk}
+Nad dowolnym ciałem $k$ grupa $\Aut k^2$ jest iloczynem amalgamowanym $\mathrm{Aff}*_B J$.
+W szczególności każdy nieafiniczny automorfizm ma zapis zredukowany
+$F=a_0\,j_1\,a_1\,j_2\cdots j_k\,a_k$, gdzie $j_i\in J\setminus B$, $a_1,\dots,a_{k-1}\in\mathrm{Aff}\setminus B$.
+\end{twierdzenie}
+
+\begin{lemat}[o stopniu; przyjęty z literatury, np.\ \cite{FM}]\label{lem:stopien}
+Ciąg $(\deg j_1,\dots,\deg j_k)$ (\emph{multistopień}) nie zależy od zapisu zredukowanego,
+$\deg j_i\ge2$ oraz $\deg F=\prod_i\deg j_i$.
+\end{lemat}
+
+\begin{uwaga}
+Oba fakty nie były w eksperymencie sprawdzane; cały dowód ograniczenia dolnego jest
+\emph{warunkowy} względem nich. W \cite{FM} lemat jest sformułowany nad $\mathbb C$; agenci uznali
+(iter02/zad3), że dowód przenosi się na dowolne ciało -- tego nie weryfikowano niezależnie.
+\end{uwaga}
+
+Z lematu \ref{lem:stopien} wynika, że automorfizm stopnia $d\le8$ ma jeden z multistopni
+$(n)$, $2\le n\le8$, $(2,2)$, $(2,3)$, $(3,2)$, $(2,4)$, $(4,2)$, $(2,2,2)$ (lub jest afiniczny);
+lista jest pełna (wyliczenie rozkładów uporządkowanych, iter04/zad3).
+
+\subsection{Słowa długości $0$ i $1$: formy afiniczne}
+\begin{stwierdzenie}[OBLICZENIOWE, iter01/zad1, iter02/zad3, iter04/zad3]\label{st:formy}
+Nie istnieją niestałe funkcje afiniczne $l,l'$ na $\Q^2$ takie, że $l(p_i)=l'(q_i)$ dla $i=1,\dots,6$.
+\end{stwierdzenie}
+\begin{proof}[Opis obliczenia]
+Warunek jest jednorodnym układem liniowym w $5$ niewiadomych (współczynniki $l$ i $l'$ po
+utożsamieniu stałych); macierz $[x(p_i),\,y(p_i),\,1,\,-x(q_i),\,-y(q_i)]_{i=1..6}$ ma rząd $5$
+(dokładnie nad $\Q$, sympy), więc rozwiązanie jest tylko stałe.
+\end{proof}
+
+\begin{stwierdzenie}[UDOWODNIONE przy tw.~\ref{tw:jvdk}]\label{st:dl1}
+Żaden automorfizm o multistopniu długości $\le1$ (w tym żaden afiniczny ani stopnia pierwszego)
+nie realizuje bijekcji $p_i\mapsto q_i$.
+\end{stwierdzenie}
+\begin{proof}
+Jeśli $F=\alpha\circ j\circ\beta$, $j\in J$, to pierwsza współrzędna $\alpha^{-1}\circ F$ jest pierwszą
+współrzędną $j\circ\beta$, czyli niestałą formą afiniczną $l$; wtedy $l(p_i)=l'(q_i)$ dla
+$l'=(\alpha^{-1})_1$, wbrew stw.~\ref{st:formy}. Przypadek afiniczny jest analogiczny.
+\end{proof}
+
+\subsection{Słowa długości $2$}
+Każde słowo długości $2$ sprowadza się (sprzęgając zamianą zmiennych i wchłaniając elementy $B$)
+do $F=\alpha\circ T_x(g)\circ T_y(f)\circ\beta$. Niech $\beta=(l,l'')$, $\alpha^{-1}=(n,m)$. Wtedy
+$F(p_i)=q_i$ jest równoważne układowi
+\begin{equation*}
+\text{(A)}\ \ f(l(p_i))+l''(p_i)=m(q_i),\qquad \text{(B)}\ \ g(m(q_i))+l(p_i)=n(q_i),\qquad i=1,\dots,6,
+\end{equation*}
+oraz $\deg F=\deg f\cdot\deg g$ (iter01/zad2). Przy ustalonych $l$, $m$ oba warunki są
+\emph{liniowe} względem współczynników $f,l''$ (odp.\ $g,n$).
+
+\begin{stwierdzenie}[UDOWODNIONE z rachunkiem OBLICZENIOWYM, iter01/zad2, iter02/zad3]\label{st:dl2}
+W słowie długości $2$ realizującym bijekcję oba czynniki trójkątne mają stopień $\ge3$.
+W szczególności multistopnie $(2,2),(2,3),(3,2),(2,4),(4,2)$ są wykluczone.
+\end{stwierdzenie}
+\begin{proof}[Szkic]
+Jeśli $\deg f\le2$ i $l=ax+by$, to (A) ma niezerowe rozwiązanie wtedy i tylko wtedy, gdy znika
+wyznacznik macierzy $6\times6$ o kolumnach $l(p_i)^2,\ x(p_i),\ y(p_i),\ 1,\ -x(q_i),\ -y(q_i)$
+(gdy współczynnik przy $l^2$ znika, dostajemy zależność afiniczną wykluczoną w stw.~\ref{st:formy}).
+Dokładny rachunek daje wyznacznik $-1296\,(a^2+ab+b^2)$, niezerowy dla $(a,b)\ne(0,0)$ nawet nad
+$\mathbb R$. Dla (B) rachunek jest symetryczny (zamiana ról $p$ i $q$). Niezależnie bazy Gröbnera dla
+multistopni $(2,2)$, $(2,3)$, $(3,2)$ (iter01/zad1, skrypty \texttt{st4.sage}, \texttt{st6.sage},
+odtworzone w iter02/zad3) potwierdzają brak rozwiązań wymiernych.
+\end{proof}
+
+\subsection{Klasa $(2,2,2)$}
+\begin{stwierdzenie}[UDOWODNIONE przy tw.~\ref{tw:jvdk}, iter03/zad3]\label{st:red222}
+Każdy automorfizm multistopnia $(2,2,2)$ ma postać
+$F=\alpha\circ T_y(f_3)\circ T_x(g)\circ T_y(f_1)\circ\beta$, gdzie $\alpha,\beta$ są afiniczne,
+a $\deg f_1=\deg g=\deg f_3=2$.
+\end{stwierdzenie}
+\begin{proof}[Szkic]
+Rozkład Bruhata $\mathrm{Aff}=B\sqcup B\sigma B$ ($\sigma$ -- zamiana zmiennych), tożsamość
+$\sigma J\sigma\subset T_x\cdot D$ i wchłanianie elementów $B$ w sąsiednie czynniki trójkątne.
+\end{proof}
+
+Niech $\beta=(l,l')$, $\alpha^{-1}=(n,m)$, $u_i=l(p_i)$, $v_i=l'(p_i)+f_1(u_i)$. Warunek
+$F(p_i)=q_i$ przyjmuje postać
+\begin{equation*}
+\text{(A)}\ \ u_i+g(v_i)=n(q_i),\qquad \text{(B)}\ \ v_i+f_3(n(q_i))=m(q_i).
+\end{equation*}
+Normalizacje (UDOWODNIONE w iter03/zad3): $l\in\{x+sy,\ y\}$, $l'$ bez wyrazu wolnego,
+$f_1=u^2+a_1u$, $n\in\{\mu(x+ry),\ \mu y\}$ bez wyrazu wolnego, przy czym skala $\mu$ pozostaje
+niewiadomą. Niezdegenerowanie ($\det\alpha,\det\beta,\mu$ i współczynniki wiodące niezerowe)
+wymuszamy dodatkową zmienną $w$ (równanie $w\cdot\mu\, g_2 h_2\det\alpha\det\beta=1$). Daje to
+cztery wyczerpujące przypadki: \emph{ll} ($l=x+sy$, $n=\mu(x+ry)$), \emph{ly}, \emph{yl}, \emph{yy}.
+
+\subsection{Narzędzia obliczeniowe}
+Rachunki prowadzono dokładnie nad $\Q$ w Sage (bazy Gröbnera, eliminacja i saturacja w Singularze)
+oraz w sympy; każde obliczenie uruchamiano z limitem czasu (zwykle 200--300\,s). Wynik bazy
+Gröbnera $[1]$ nad $\Q$ oznacza brak rozwiązań nawet nad $\mathbb C$. Rachunki modulo liczba
+pierwsza ($p=32003,65521$) traktujemy jedynie jako przesłanki. Skrypty leżą w katalogach
+\texttt{praca/iterNN/zadK/skrypty/}. Konstrukcje ograniczenia górnego polegały na przeglądzie form
+$l,m$ o małych współczynnikach całkowitych i rozwiązaniu liniowych układów (A), (B) względem $f,g$
+(iter01/zad2, \texttt{szukaj.sage}, \texttt{zbuduj.sage}). Każde rozwiązanie sprawdzał weryfikator
+\texttt{narzedzia/verify.py}.

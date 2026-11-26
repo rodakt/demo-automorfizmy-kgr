@@ -1,1 +1,53 @@
-% Sekcję uzupełnia agent-redaktor.
+\section{Wnioski i pytania otwarte}
+
+\begin{twierdzenie}[ZWERYFIKOWANE]
+Istnieje automorfizm wielomianowy $F$ płaszczyzny $\Q^2$ stopnia $9$ spełniający $F(p_i)=q_i$,
+$i=1,\dots,6$: złożenie dwóch odwzorowań trójkątnych stopnia $3$ z afinicznymi (iter01/zad2,
+\texttt{rozwiazanie\_st9.json}). Jest to najniższy znaleziony stopień.
+\end{twierdzenie}
+
+\begin{twierdzenie}[UDOWODNIONE przy tw.~\ref{tw:jvdk} i lem.~\ref{lem:stopien}, z rachunkami OBLICZENIOWYMI]
+Każdy automorfizm wielomianowy $\Q^2$ realizujący bijekcję $p_i\mapsto q_i$ ma stopień $\ge8$.
+Stopień $8$ jest możliwy tylko dla multistopnia $(2,2,2)$, czyli dla przypadku ll z rozdz.~Metoda.
+\end{twierdzenie}
+\begin{proof}
+Lista multistopni o iloczynie $\le8$, stw.~\ref{st:dl1} (długość $\le1$), stw.~\ref{st:dl2} (długość $2$);
+przypadki ly, yl, yy klasy $(2,2,2)$ są wykluczone bazami Gröbnera (OBLICZENIOWE, iter02/zad2,
+iter03/zad3).
+\end{proof}
+
+\begin{stwierdzenie}[OBLICZENIOWE]
+W klasie słów z dwoma czynnikami trójkątnymi ($\alpha\circ T_x(g)\circ a\circ T_y(f)\circ\beta$)
+najmniejszy stopień rozwiązania to $9$.
+\end{stwierdzenie}
+
+\begin{hipoteza}
+Przypadek ll nie ma rozwiązań wymiernych. W konsekwencji minimalny stopień automorfizmu
+realizującego tę bijekcję wynosi $9$.
+\end{hipoteza}
+Za hipotezą przemawiają: puste włókna dla wszystkich sprawdzonych wartości $(s,r)$, $r$ i $s$; baza
+$[1]$ nad $\mathrm{GF}(p)(r)$; to, że we włóknach $r=\pm1,\pm2,\pm3,\pm\frac12$ rozwiązania leżą nad
+ciałami kwadratowymi; brak spójnej rekonstrukcji wymiernych pierwiastków $P(r)$. Żadna z tych
+przesłanek nie jest dowodem: wynik modulo $p$ dla ogólnego $r$ nie wyklucza skończenie wielu
+wyjątkowych $r\in\Q$.
+
+\begin{uwaga}
+Symetria danych (rząd $3$, przeciwne orientacje trójkątów) jest widoczna w rachunkach: czynnik
+$r^2+r+1$ (pierwiastki to pierwiastki trzeciego stopnia z jedności), forma $a^2+ab+b^2$ i
+rozwiązania $(2,2)$ nad $\Q(\sqrt{-3})$. Sugeruje to (HIPOTEZA), że przeszkodą jest
+arytmetyka ciała $\Q(\sqrt{-3})$ i że nad $\Q(\sqrt{-3})$ minimalny stopień mógłby być niższy.
+\end{uwaga}
+
+\subsection*{Pytania otwarte}
+\begin{enumerate}
+\item Czy przypadek ll klasy $(2,2,2)$ ma rozwiązania wymierne? Konkretna droga: wyznaczyć
+  wielomian eliminacyjny $P(r)\in\Q[r]$ (np.\ przez rekonstrukcję chińską z wielu liczb pierwszych
+  albo przez \texttt{msolve}), znaleźć jego pierwiastki wymierne i zbadać nad nimi włókna.
+  Alternatywa: baza Gröbnera nad $\Q(r)$ z certyfikatem $1=\sum c_if_i$ i analizą mianowników.
+\item Niezależna powtórka przypadku ly bez normalizacji (nie zakończyła się w limicie czasu).
+\item Precyzyjne źródło lematu o stopniu nad dowolnym ciałem (w szczególności nad $\Q$).
+\item Czy nad $\Q(\sqrt{-3})$ (lub nad $\mathbb C$) istnieje rozwiązanie stopnia $4$ lub $8$? Jak
+  minimalny stopień zależy od ciała?
+\item Czy symetrię rzędu $3$ da się wykorzystać do konstrukcji lub do dowodu (np.\ szukając $F$
+  przemiennego z $L$ w odpowiednim sensie)?
+\end{enumerate}
