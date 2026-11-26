@@ -51,3 +51,7 @@ Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
 [13:31:44] == iteracja 04: weryfikacja
 Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
 [13:31:45] najlepszy zweryfikowany stopień: 9
+[13:31:55] Za mało czasu na kolejną iterację
+[13:31:55] == raport końcowy
+Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
+[13:31:56] najlepszy zweryfikowany stopień: 9
