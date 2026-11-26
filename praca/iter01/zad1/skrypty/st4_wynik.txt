@@ -1,0 +1,5 @@
+przypadek 0 0 baza: [w^2 + 22/169*w + 1/169, s - 169/8*w - 7/8, k - 169/2*w - 9/2, s2 + 169/8*w + 15/8, k2 + 169/2*w + 9/2] dim 0
+ skladowe: [Ideal (169*w^2 + 22*w + 1, T2, T1, 4*A22 + 169*w + 9, -2*A12^2 + 4/3*A12*T1 - 2/9*T1^2 + A12 + A21 + 2*A22 - 1/3*T1 + 2/3*T2 - 1/2, 8*A12 + 169*w + 11, A11 + 2*A12 + 2/3*T1 + 1/2, 3*A11^2 + 18*A11*A12 + 27*A12^2 + 2*A11*T1 + 6*A12*T1 + 1/3*T1^2 + k2 - A21 - 3*A22 - 1/3*T2, s2 - A11 - 3*A12 - 1/3*T1, 2*k - 169*w - 9, 8*s - 169*w - 7) of Multivariate Polynomial Ring in s, k, s2, k2, A11, A12, A21, A22, T1, T2, w over Rational Field]
+przypadek 0 1 baza: [1] dim -1
+przypadek 1 0 baza: [1] dim -1
+przypadek 1 1 baza: [1] dim -1

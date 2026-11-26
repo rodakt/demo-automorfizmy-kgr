@@ -1,0 +1,51 @@
+{
+ "status": "wynik_negatywny",
+ "podsumowanie": "Nie znaleziono nowych rozwiązań (najlepsze znane: stopień 25, iter00). Wykazano, że żaden automorfizm wielomianowy Q² stopnia ≤ 7 nie spełnia F(p_i)=q_i: stopnie pierwsze i 1 wykluczone dowodem (formy afiniczne l(p_i)=l'(q_i) są tylko stałe), stopień 4 = multistopień (2,2) wykluczony bazą Gröbnera (jedyne rozwiązania nad Q(√−3)), stopień 6 = (2,3),(3,2) wykluczony bazą Gröbnera (brak rozwiązań nawet nad C). Ograniczenie dolne: stopień ≥ 8 (przy założeniu znanego lematu o stopniu iloczynowym).",
+ "najlepszy_stopien": null,
+ "twierdzenia": [
+  {
+   "tresc": "Nie istnieją niestałe formy afiniczne l, l' z l(p_i)=l'(q_i) dla i=1..6.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Układ liniowy 6 równań, 6 niewiadomych, sympy linsolve dokładnie nad Q: tylko l=l'=stała.",
+   "pliki": [
+    "skrypty/formy_afiniczne.py"
+   ]
+  },
+  {
+   "tresc": "Żaden automorfizm o multistopniu długości ≤ 1 (w szczególności żaden stopnia 1 ani stopnia pierwszego: 2,3,5,7,...) nie przeprowadza p_i na q_i.",
+   "etykieta": "UDOWODNIONE",
+   "uzasadnienie": "Tw. Junga–van der Kulka + lemat Friedlanda–Milnora (stopień całkowity słowa zredukowanego = iloczyn stopni czynników trójkątnych; przyjęty z literatury). F=α∘(x,y+f(x))∘β; pierwsze współrzędne β i α^{-1} dają formy l, l' z l(p_i)=l'(q_i), sprzeczność z poprzednim twierdzeniem. Szczegóły w notatki.md.",
+   "pliki": [
+    "skrypty/formy_afiniczne.py"
+   ]
+  },
+  {
+   "tresc": "Nie istnieje automorfizm Q² stopnia 4 (multistopień (2,2)) z F(p_i)=q_i; nie istnieje nawet nad R.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Normalizacja F=α t a t β, t=(x,y+x²), opisana i uzasadniona w notatki.md; baza Gröbnera w Sage/Singular: 3 przypadki dają [1], czwarty ideał 0-wymiarowy zawiera 169w²+22w+1 (wyróżnik −192).",
+   "pliki": [
+    "skrypty/st4.sage",
+    "skrypty/st4_wynik.txt"
+   ]
+  },
+  {
+   "tresc": "Nie istnieje automorfizm Q² o multistopniu (3,2) ani (2,3) z F(p_i)=q_i (nawet nad C); zatem brak rozwiązań stopnia 6.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Normalizacja jak w notatki.md (strona sześcienna zachowuje translację c0, bo translacja x nie komutuje z (x,y+x³)); (2,3) to (3,2) dla F^{-1}. Wszystkie 8 baz Gröbnera = [1].",
+   "pliki": [
+    "skrypty/st6.sage",
+    "skrypty/st6_wynik.txt"
+   ]
+  },
+  {
+   "tresc": "Każdy automorfizm Q² z F(p_i)=q_i ma stopień ≥ 8.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Złożenie powyższych: stopnie 1,2,3,5,7 (dowód), 4 i 6 (obliczenie). Zależy od lematu literaturowego o stopniu iloczynowym.",
+   "pliki": [
+    "skrypty/formy_afiniczne.py",
+    "skrypty/st4.sage",
+    "skrypty/st6.sage"
+   ]
+  }
+ ]
+}

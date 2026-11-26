@@ -1,0 +1,7 @@
+{"status":"bez_rozstrzygniecia",
+ "podsumowanie":"Przeszukano słowa A2∘T3∘T2∘T1∘A1 z trzema ścinaniami stopnia 2 (stopień 8) dla 3649 losowań całkowitych A1, eliminując A2 i licząc bazy Gröbnera nad Q. Nie znaleziono rozwiązania, ale przeszukiwanie było w praktyce puste (zob. niżej). Wszystkie przypadki dawały ideał wymiaru 1; w jednym sprawdzonym przypadku wszystkie składowe były zdegenerowane, pozostałych nie zbadano. Ansatzu symetrycznego nie zdążono sprawdzić.",
+ "najlepszy_stopien":null,
+ "twierdzenia":[
+  {"tresc":"Dla A1=[[-1,-1],[-1,0]], t=(0,2) nie istnieje (nawet nad Q̄) słowo A2∘T3∘T2∘T1∘A1 z T1: y+=ax²+bx, T2: x+=cy²+dy, T3: y+=ex²+gx, a·c·e≠0, przeprowadzające p_i na q_i.","etykieta":"OBLICZENIOWE","uzasadnienie":"Saturacja ideału względem a·c·e daje ideał jednostkowy (Singular przez Sage).","pliki":["skrypty/test_dim1.sage"]},
+  {"tresc":"Dla wszystkich 3649 losowanych A1 ideał (bez saturacji) ma wymiar 1, co sugeruje (HIPOTEZA, sprawdzone tylko w jednym przypadku) zawsze obecne składowe zdegenerowane; przeszukiwanie punktów wymiernych nie zostało faktycznie wykonane.","etykieta":"OBLICZENIOWE","uzasadnienie":"Log tmp/postepb.txt; to opis zakresu, nie wynik negatywny.","pliki":["skrypty/szukaj222b.sage"]}
+ ]}

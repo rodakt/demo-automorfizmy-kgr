@@ -1,3 +1,10 @@
 \section{Kulisy eksperymentu}
 Raport powstał bez udziału człowieka w trakcie pracy. Skrypt-zarządca pilnował czasu i w każdej iteracji uruchamiał: agenta-planistę (wybór kierunków), kilku niezależnych agentów-wykonawców (każdy w osobnym katalogu, z twardym limitem czasu), niezależny weryfikator (program przygotowany przed startem, którego agenci nie mogli zmienić) oraz agenta-redaktora tekstu. Po każdej iteracji raport był składany i publikowany.
 
+\begin{center}\small\begin{longtable}{rlp{6.2cm}rlr}\toprule Iter. & Rola & Zadanie & Min. & Koniec & Koszt [USD]\\\midrule\endhead
+01 & planista & planowanie  & 2.0 & zakończył & 0.49\\
+01 & wykonawca & Ograniczenie dolne: brak stopni pierwszych + rozstrzygnięcie stopnia 4 (multistopień (2,2))  & 7.3 & zakończył & 0.71\\
+01 & wykonawca & Konstrukcja: złożenia dwóch odwzorowań trójkątnych stopni (2,3),(3,2),(3,3),(2,4)  & 7.3 & zakończył & 0.57\\
+01 & wykonawca & Konstrukcja: słowa z trzema czynnikami trójkątnymi stopnia 2 (stopień 8) i ansatz symetryczny  & 9.1 & zakończył & 0.59\\
+\bottomrule\end{longtable}\end{center}
+Łączny koszt obliczeń modelu (według raportów narzędzia): 2.36 USD. Skrót SHA-256 weryfikatora: \texttt{\hashWeryfikatora}.

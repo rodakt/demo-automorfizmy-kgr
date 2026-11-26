@@ -1,16 +1,21 @@
-Najniższy stopień automorfizmu przyjętego przez niezależny weryfikator: \textbf{25} (znane ograniczenie górne: $25$). Weryfikator sprawdza dokładnie, w arytmetyce liczb wymiernych, warunki $F(p_i)=q_i$, odwracalność (odwrotność wielomianowa o współczynnikach wymiernych) oraz stopień. Stopień ten jest ograniczeniem \emph{górnym}; o ograniczeniach dolnych mówią wyłącznie twierdzenia opisane w dalszych częściach raportu.
+Najniższy stopień automorfizmu przyjętego przez niezależny weryfikator: \textbf{9} (znane ograniczenie górne: $25$). Weryfikator sprawdza dokładnie, w arytmetyce liczb wymiernych, warunki $F(p_i)=q_i$, odwracalność (odwrotność wielomianowa o współczynnikach wymiernych) oraz stopień. Stopień ten jest ograniczeniem \emph{górnym}; o ograniczeniach dolnych mówią wyłącznie twierdzenia opisane w dalszych częściach raportu.
 
-Przyjęte rozwiązania: 1; odrzucone: 0.
+Przyjęte rozwiązania: 2; odrzucone: 0.
 \begin{center}\small\begin{tabular}{rlp{5.2cm}p{5.6cm}}\toprule Stopień & Czynniki & Autor & Plik\\\midrule
+9 & 3$\cdot$3 & iter01/zad2 & \texttt{praca/\allowbreak{}iter01/\allowbreak{}zad2/\allowbreak{}rozwiazanie\_st9.json}\\
 25 & 5$\cdot$5 & konstrukcja bazowa (skrypt przygotowany przed eksperymentem) & \texttt{praca/\allowbreak{}iter00/\allowbreak{}baza/\allowbreak{}rozwiazanie\_bazowe.json}\\
 \bottomrule\end{tabular}\end{center}
 \subsection*{Najlepsze znalezione odwzorowanie}
-Złożenie dwóch odwzorowań trójkątnych stopni 5 i 5 z interpolacji Lagrange'a, otoczone ścinaniami; stopień nie przekracza (m-1)\^{}2 = 25.
+alpha o t1 o t2 o beta, beta=(0 x+1 y, l''), t2: y+=f(x) st.3, t1: x+=g(y) st.3; l=(0, 1), m=(2, -1)
 \noindent $F = \varphi_n\circ\dots\circ\varphi_1$, gdzie (w kolejności działania):
 \begin{align*}
-\varphi_{1}&\colon (x,y)\mapsto\left(x + 2 y,\ y\right)\\\varphi_{2}&\colon (x,y)\mapsto\left(x,\ y + \left(\frac{1373 x^{5}}{356400} - \frac{1589 x^{4}}{118800} - \frac{11767 x^{3}}{32400} + \frac{15401 x^{2}}{13200} + \frac{1546 x}{495} - \frac{7609}{1100}\right)\right)\\\varphi_{3}&\colon (x,y)\mapsto\left(x + \left(- \frac{1373 y^{5}}{356400} + \frac{1589 y^{4}}{118800} + \frac{11767 y^{3}}{32400} - \frac{15401 y^{2}}{13200} - \frac{1546 y}{495} + \frac{7609}{1100}\right),\ y\right)\\\varphi_{4}&\colon (x,y)\mapsto\left(x,\ - 2 x + y\right)
+\varphi_{1}&\colon (x,y)\mapsto\left(y,\ - x\right)\\\varphi_{2}&\colon (x,y)\mapsto\left(x,\ y + \left(- \frac{3 x^{3}}{8} + \frac{19 x}{8}\right)\right)\\\varphi_{3}&\colon (x,y)\mapsto\left(x + \left(\frac{2 y^{3}}{35} - \frac{13 y^{2}}{70} - \frac{69 y}{70} + \frac{9}{35}\right),\ y\right)\\\varphi_{4}&\colon (x,y)\mapsto\left(- x,\ - 2 x - y\right)
 \end{align*}
-Postać rozwinięta ma 702 wyrazów; podajemy ją tylko w pliku źródłowym rozwiązania.
+Postać rozwinięta:
+\begin{flushleft}\small
+$F_1(x,y) = \frac{2 x^{3}}{35} + \frac{9 x^{2} y^{3}}{140} - \frac{57 x^{2} y}{140} + \frac{13 x^{2}}{70} + \frac{27 x y^{6}}{1120} - \frac{171 x y^{4}}{560} + \frac{39 x y^{3}}{280} + \frac{1083 x y^{2}}{1120} - \frac{247 x y}{280} - \frac{69 x}{70} + \frac{27 y^{9}}{8960} - \frac{513 y^{7}}{8960} + \frac{117 y^{6}}{4480} + \frac{3249 y^{5}}{8960} - \frac{741 y^{4}}{2240} - \frac{1453 y^{3}}{1280} + \frac{4693 y^{2}}{4480} + \frac{751 y}{560} - \frac{9}{35}$\par\medskip
+$F_2(x,y) = \frac{4 x^{3}}{35} + \frac{9 x^{2} y^{3}}{70} - \frac{57 x^{2} y}{70} + \frac{13 x^{2}}{35} + \frac{27 x y^{6}}{560} - \frac{171 x y^{4}}{280} + \frac{39 x y^{3}}{140} + \frac{1083 x y^{2}}{560} - \frac{247 x y}{140} - \frac{34 x}{35} + \frac{27 y^{9}}{4480} - \frac{513 y^{7}}{4480} + \frac{117 y^{6}}{2240} + \frac{3249 y^{5}}{4480} - \frac{741 y^{4}}{1120} - \frac{1213 y^{3}}{640} + \frac{4693 y^{2}}{2240} + \frac{43 y}{140} - \frac{18}{35}$
+\end{flushleft}
 \IfFileExists{gen/najlepsze.pdf}{\begin{figure}[h!]\centering\includegraphics[width=\textwidth]{gen/najlepsze.pdf}\caption{Łamana $p_1\to\dots\to p_m$ (lewa) i jej obraz przez najlepsze znalezione $F$ (prawa); barwa wskazuje położenie wzdłuż łamanej.}\end{figure}}{}
 \IfFileExists{gen/czynniki.pdf}{\begin{figure}[h!]\centering\includegraphics[width=\textwidth]{gen/czynniki.pdf}\caption{Działanie kolejnych czynników $\varphi_k$ najlepszego $F$ na punkty i łamaną. Czynnik trójkątny przesuwa punkty tylko pionowo albo tylko poziomo; każdy panel ma własny kadr.}\end{figure}}{}
 \IfFileExists{gen/postep.pdf}{\begin{figure}[h!]\centering\includegraphics[width=0.7\textwidth]{gen/postep.pdf}\caption{Najniższy zweryfikowany stopień w kolejnych minutach eksperymentu.}\end{figure}}{}

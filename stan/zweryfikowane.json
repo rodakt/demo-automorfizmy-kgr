@@ -1,11 +1,31 @@
 {
  "m": 6,
  "ograniczenie_znane": 25,
- "najlepszy_stopien": 25,
- "najlepszy_plik": "praca/iter00/baza/rozwiazanie_bazowe.json",
- "liczba_zaakceptowanych": 1,
+ "najlepszy_stopien": 9,
+ "najlepszy_plik": "praca/iter01/zad2/rozwiazanie_st9.json",
+ "liczba_zaakceptowanych": 2,
  "liczba_odrzuconych": 0,
  "rozwiazania": [
+  {
+   "plik": "praca/iter01/zad2/rozwiazanie_st9.json",
+   "ok": true,
+   "stopien": 9,
+   "bledy": [],
+   "autor": "iter01/zad2",
+   "opis": "alpha o t1 o t2 o beta, beta=(0 x+1 y, l''), t2: y+=f(x) st.3, t1: x+=g(y) st.3; l=(0, 1), m=(2, -1)",
+   "stopnie_czynnikow": [
+    3,
+    3
+   ],
+   "F": [
+    "2*x**3/35 + 9*x**2*y**3/140 - 57*x**2*y/140 + 13*x**2/70 + 27*x*y**6/1120 - 171*x*y**4/560 + 39*x*y**3/280 + 1083*x*y**2/1120 - 247*x*y/280 - 69*x/70 + 27*y**9/8960 - 513*y**7/8960 + 117*y**6/4480 + 3249*y**5/8960 - 741*y**4/2240 - 1453*y**3/1280 + 4693*y**2/4480 + 751*y/560 - 9/35",
+    "4*x**3/35 + 9*x**2*y**3/70 - 57*x**2*y/70 + 13*x**2/35 + 27*x*y**6/560 - 171*x*y**4/280 + 39*x*y**3/140 + 1083*x*y**2/560 - 247*x*y/140 - 34*x/35 + 27*y**9/4480 - 513*y**7/4480 + 117*y**6/2240 + 3249*y**5/4480 - 741*y**4/1120 - 1213*y**3/640 + 4693*y**2/2240 + 43*y/140 - 18/35"
+   ],
+   "liczba_wyrazow": 38,
+   "czas_weryfikacji_s": 0.06,
+   "sha256": "8661452bfb0c3582ab8817e089ab26e0219d880296feed575594938f002c1a2d",
+   "zauwazono": "12:59:37"
+  },
   {
    "plik": "praca/iter00/baza/rozwiazanie_bazowe.json",
    "ok": true,

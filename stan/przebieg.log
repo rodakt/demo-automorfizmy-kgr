@@ -2,3 +2,16 @@
 OK  praca/iter00/baza/rozwiazanie_bazowe.json stopień=25 
 Zaakceptowane: 1, odrzucone: 0, najlepszy stopień: 25
 [12:48:23] najlepszy zweryfikowany stopień: 25
+[12:48:36] == iteracja 01: planowanie
+[12:50:34] agent iter01_planista zakończony (kod 0, koszt 0.48820539999999996 USD)
+[12:50:34] == iteracja 01: 3 wykonawców po 12 min
+[12:50:34] start iter01_zad1: Ograniczenie dolne: brak stopni pierwszych + rozstrzygnięcie stopnia 4 (multistopień (2,2))
+[12:50:35] start iter01_zad2: Konstrukcja: złożenia dwóch odwzorowań trójkątnych stopni (2,3),(3,2),(3,3),(2,4)
+[12:50:35] start iter01_zad3: Konstrukcja: słowa z trzema czynnikami trójkątnymi stopnia 2 (stopień 8) i ansatz symetryczny
+[12:57:53] agent iter01_zad1 zakończony (kod 0, koszt 0.7102262000000001 USD)
+[12:57:53] agent iter01_zad2 zakończony (kod 0, koszt 0.5684106 USD)
+[12:59:37] agent iter01_zad3 zakończony (kod 0, koszt 0.5913492 USD)
+[12:59:37] == iteracja 01: weryfikacja
+OK  praca/iter01/zad2/rozwiazanie_st9.json stopień=9 
+Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
+[12:59:37] najlepszy zweryfikowany stopień: 9

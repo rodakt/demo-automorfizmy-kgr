@@ -1,0 +1,8 @@
+(3,2): szescienne przy p przypadek 0 0 baza[:4]: [1] dim -1
+(3,2): szescienne przy p przypadek 0 1 baza[:4]: [1] dim -1
+(3,2): szescienne przy p przypadek 1 0 baza[:4]: [1] dim -1
+(3,2): szescienne przy p przypadek 1 1 baza[:4]: [1] dim -1
+(2,3): szescienne przy q przypadek 0 0 baza[:4]: [1] dim -1
+(2,3): szescienne przy q przypadek 0 1 baza[:4]: [1] dim -1
+(2,3): szescienne przy q przypadek 1 0 baza[:4]: [1] dim -1
+(2,3): szescienne przy q przypadek 1 1 baza[:4]: [1] dim -1
