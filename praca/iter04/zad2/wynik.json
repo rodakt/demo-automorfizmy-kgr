@@ -1,0 +1,8 @@
+{"status":"bez_rozstrzygniecia",
+ "podsumowanie":"Eliminacja układu ll (parametryzacja z ll_elim.sage, saturacja przez w) do zmiennej r mod p jest szybka (ok. 30 s) i daje niezerowy wielomian stopnia 18 dla p=32003 i p=65521; zawiera czynnik (r²+r+1)³ oraz 3 czynniki liniowe i 3 kubiki mod p. Rekonstrukcja wymierna pierwiastków liniowych jest niespójna między liczbami pierwszymi, co sugeruje (HIPOTEZA) brak pierwiastków wymiernych P nad Q. Eliminacja nad Q nie skończyła się w 230 s. Dowód braku stopnia 8 NIE jest kompletny.",
+ "najlepszy_stopien":null,
+ "twierdzenia":[
+ {"tresc":"Ideał eliminacyjny układu ll (z warunkiem niezdegenerowania przez w) zredukowanego mod p, przecięty z GF(p)[r], jest generowany przez niezerowy wielomian stopnia 18, dla p=32003 i p=65521.","etykieta":"OBLICZENIOWE","uzasadnienie":"Singular eliminate przez Sage; tmp/elim_32003.txt, tmp/elim_65521.txt. Rachunek mod p — nie dowodzi niczego nad Q.","pliki":["skrypty/ll_elim_r_modp.sage"]},
+ {"tresc":"Rozkład tych wielomianów: mod 32003 — 3 liniowe·(r²+r+1)³·3 kubiki; mod 65521 — 3 liniowe·(r²+r+1)³ (rozłożone na liniowe)·3 kubiki.","etykieta":"OBLICZENIOWE","uzasadnienie":"tmp/faktor_modp.txt","pliki":["skrypty/faktor_modp.sage"]},
+ {"tresc":"Wielomian eliminacyjny P(r) nad Q ma stopień 18 i nie ma pierwiastków wymiernych (poza ewentualnie przypadkami zdegenerowanymi), więc przypadek ll nie ma rozwiązań wymiernych.","etykieta":"HIPOTEZA","uzasadnienie":"Zgodność stopnia mod dwóch p; rekonstrukcja wymierna pierwiastków liniowych niespójna (67/99 vs 173/118, reszta brak; tmp/rekonstr.txt). Brak P nad Q (eliminacja nad Q: timeout 230 s).","pliki":["skrypty/rekonstr.sage","skrypty/ll_elim_r_Q.sage"]}
+ ]}

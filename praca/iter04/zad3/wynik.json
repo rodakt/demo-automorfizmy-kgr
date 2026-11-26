@@ -1,0 +1,10 @@
+{"status": "bez_rozstrzygniecia",
+ "podsumowanie": "Spisano pełny łańcuch dowodu deg ≥ 9 w dowod.md: JvdK + lemat o stopniu, wykluczenie długości 0–1 (brak form afinicznych, rząd 5 odtworzony), długości 2 z czynnikiem stopnia 2, redukcja (2,2,2) i przypadki ly, yl, yy. Lista multistopni o iloczynie ≤ 8 jest kompletna, nie znaleziono zgubionych przypadków zdegenerowanych. Jedyną luką matematyczną pozostaje przypadek ll, więc deg ≥ 9 to nadal HIPOTEZA; stopień 9 ponownie przyjęty przez weryfikator.",
+ "najlepszy_stopien": 9,
+ "twierdzenia": [
+  {"tresc": "Rozwiązanie iter01/zad2/rozwiazanie_st9.json stopnia 9 jest przyjmowane przez verify.py.", "etykieta": "OBLICZENIOWE", "uzasadnienie": "Ponowne uruchomienie weryfikatora, ok=true, stopien=9.", "pliki": ["tmp/verify_st9.txt"]},
+  {"tresc": "Nie istnieją niestałe formy afiniczne l, l' z l(p_i)=l'(q_i); zatem żaden automorfizm o multistopniu długości ≤ 1 nie spełnia warunków.", "etykieta": "UDOWODNIONE", "uzasadnienie": "Rząd macierzy 6×5 równy 5 (odtworzone sympy); dla F=α∘e∘T_y(f)∘β pierwsza współrzędna α⁻¹∘F jest niestałą formą afiniczną.", "pliki": ["skrypty/kontrola_formy.py", "tmp/kontrola_formy.txt", "dowod.md"]},
+  {"tresc": "Multistopnie o iloczynie ≤ 8 to dokładnie (n) dla n=2..8, (2,2),(2,3),(3,2),(2,4),(4,2),(2,2,2); wszystkie poza (2,2,2) są wykluczone, więc deg F ≥ 8 (modulo JvdK i lemat o stopniu).", "etykieta": "UDOWODNIONE", "uzasadnienie": "Wyliczenie rozkładów; wykluczenia z iter01/zad1, iter01/zad2, iter02/zad3.", "pliki": ["dowod.md", "skrypty/kontrola_formy.py"]},
+  {"tresc": "Jeśli przypadek ll klasy (2,2,2) jest pusty, to każdy automorfizm spełniający warunki ma stopień ≥ 9, a więc 9 jest stopniem minimalnym.", "etykieta": "OBLICZENIOWE", "uzasadnienie": "Redukcja i normalizacje UDOWODNIONE (iter03/zad3), przypadki ly, yl, yy: GB=[1] (iter02/zad2, iter03/zad3).", "pliki": ["dowod.md"]},
+  {"tresc": "Przypadek ll jest pusty (więc stopień 9 jest minimalny).", "etykieta": "HIPOTEZA", "uzasadnienie": "Tylko wyniki dla włókien i mod p (iter03/zad1, zad2); pełna GB nad Q się nie skończyła.", "pliki": ["dowod.md"]}
+ ]}

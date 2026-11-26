@@ -1,0 +1,35 @@
+{
+ "status": "bez_rozstrzygniecia",
+ "podsumowanie": "Przypadek ll sprowadzono do znikania 15 minorów 4×4 macierzy [v²,v,1,n(q)−u] po liniowej parametryzacji (B). Mianownik parametryzacji to c·r(r²+r+1)²μ², więc jedynymi wyjątkowymi włóknami są r=0 (iter03: brak rozwiązań), μ=0 i r²+r+1=0 (brak r wymiernych). GB nad Q(r) nie skończyła się w 230 s. Dla 8 sprawdzonych włókien r∈{±1,±2,±3,±1/2} układ ma rozwiązania tylko przy niewymiernych (s,μ). Pozostałe r są otwarte, a najlepszy ZWERYFIKOWANY stopień to nadal 9.",
+ "najlepszy_stopien": 9,
+ "twierdzenia": [
+  {
+   "tresc": "Wspólny mianownik liniowej parametryzacji rozwiązań (B) w przypadku ll (przez t1,t2,t3) jest równy c·r·(r²+r+1)²·μ², c∈Q niezerowe.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Sage, rozkład mianownika po rozwiązaniu (B) nad Q(s,r,μ).",
+   "pliki": [
+    "skrypty/ll_minory.sage",
+    "tmp/ll_minory.out"
+   ]
+  },
+  {
+   "tresc": "W przypadku ll dla r ∈ {2, −2, 3, −3, 1, −1, 1/2, −1/2} nie ma rozwiązań wymiernych (A),(B) z μ≠0, det≠0 i niezerowym mianownikiem: znikanie minorów 4×4 wymusza (s,μ) jako punkty z ciała kwadratowego, różnego od Q.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "GB nad Q we włóknach r=±2: w²+…, s i μ liniowe w w, wyróżnik niekwadratowy.",
+   "pliki": [
+    "skrypty/ll_minory_wlokno.sage",
+    "skrypty/disc.sage",
+    "tmp/gb_r2.out",
+    "tmp/disc_r*.out"
+   ]
+  },
+  {
+   "tresc": "Przypadek ll dla pozostałych r∈Q∖{0,±1,±2,±3,±1/2} (a więc istnienie automorfizmu stopnia 8) pozostaje otwarty. Prawdopodobnie dla każdego r rozwiązania minorów leżą nad ciałem kwadratowym Q(√D(r)) różnym od Q.",
+   "etykieta": "HIPOTEZA",
+   "uzasadnienie": "Analogia z włóknami r=±2; GB nad Q(r) przerwana timeoutem.",
+   "pliki": [
+    "notatki.md"
+   ]
+  }
+ ]
+}

@@ -10,3 +10,7 @@ iter03_planista	planista	03	1795695118	1795695204	0	0.4391636000000001	7	planowa
 iter03_zad1	wykonawca	03	1795695204	1795695673	0	0.5776576	18	Przypadek ll klasy (2,2,2): eliminacja ręczna zmiennych liniowych i GB nad Q 
 iter03_zad2	wykonawca	03	1795695204	1795695673	0	0.7414208000000001	20	Przypadek ll klasy (2,2,2): GB modularny, włókna po r, punkty wymierne 
 iter03_zad3	wykonawca	03	1795695204	1795695673	0	0.6122159999999998	13	Kontrola redukcji (2,2,2) i normalizacji; powtórka ly/yl/yy bez normalizacji 
+iter04_planista	planista	04	1795695686	1795695792	0	0.4784014	7	planowanie 
+iter04_zad1	wykonawca	04	1795695792	1795696304	0	0.6538622000000002	2	ll: podwójna eliminacja liniowa i GB nad Q(r) z certyfikatem mianowników 
+iter04_zad2	wykonawca	04	1795695792	1795696304	0	0.5075421999999999	16	ll: wielomian eliminacyjny P(r) (lub P(s)) i włókna nad jego pierwiastkami 
+iter04_zad3	wykonawca	04	1795695792	1795696304	0	0.5051312	7	Spisanie i kontrola pełnego łańcucha dowodu deg ≥ 9 (z luką ll) dla raportu 
