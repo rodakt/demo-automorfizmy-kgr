@@ -1,0 +1,7 @@
+{"status": "bez_rozstrzygniecia",
+ "podsumowanie": "Szkic redukcji: przy ustalonych β i f1 warunki (A) i (B) są liniowe, więc rozwiązania multistopnia (2,2,2) odpowiadają punktom wymiernym krzywej D1=D2=0 w trzech parametrach (s,e,f). Przeszukałem siatkę s,e o małych licznikach i mianownikach (pierwiastki wymierne D1 względem f). Dało to 23 przypadki i żaden nie daje automorfizmu. Nie znaleziono rozwiązania stopnia 8; to nie jest ograniczenie dolne.",
+ "najlepszy_stopien": null,
+ "twierdzenia": [
+  {"tresc": "Przy normalizacji l=x+sy (lub l=y), l'=ex+fy, f1=u^2 istnienie słowa (2,2,2) jest równoważne warunkom D1=det[1,v,v^2,qx,qy,u]=0, D2=0 oraz warunkom niezdegenerowania.", "etykieta": "HIPOTEZA", "uzasadnienie": "Szkic redukcji w notatki.md; normalizacje nie zostały formalnie sprawdzone.", "pliki": ["skrypty/szukaj222_siatka.sage"]},
+  {"tresc": "Dla s z {a/b: |a|<=6, 1<=b<=4} lub l=y, e z {a/b: |a|<=6, 1<=b<=4} i wymiernych f z D1=0 nie istnieje automorfizm (2,2,2) spełniający zadanie (23 przypadki sprawdzone dokładnie).", "etykieta": "OBLICZENIOWE", "uzasadnienie": "Dokładna arytmetyka nad Q w Sage; brak linii KANDYDAT w tmp/log2.txt.", "pliki": ["skrypty/szukaj222_siatka.sage"]}
+ ]}

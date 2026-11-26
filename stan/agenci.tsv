@@ -2,3 +2,7 @@ iter01_planista	planista	01	1795693716	1795693834	0	0.48820539999999996	5	planow
 iter01_zad1	wykonawca	01	1795693834	1795694273	0	0.7102262000000001	13	Ograniczenie dolne: brak stopni pierwszych + rozstrzygnięcie stopnia 4 (multistopień (2,2)) 
 iter01_zad2	wykonawca	01	1795693834	1795694273	0	0.5684106	8	Konstrukcja: złożenia dwóch odwzorowań trójkątnych stopni (2,3),(3,2),(3,3),(2,4) 
 iter01_zad3	wykonawca	01	1795693834	1795694377	0	0.5913492	18	Konstrukcja: słowa z trzema czynnikami trójkątnymi stopnia 2 (stopień 8) i ansatz symetryczny 
+iter02_planista	planista	02	1795694388	1795694518	0	0.550912	6	planowanie 
+iter02_zad1	wykonawca	02	1795694518	1795694846	0	0.5188964	11	Konstrukcja stopnia 8: przeszukanie (2,2,2) redukcją liniową po formach l, n 
+iter02_zad2	wykonawca	02	1795694518	1795695107	0	0.3284224	6	Rozstrzygnięcie symboliczne klasy (2,2,2): brak rozwiązań nad Q czy stopień 8? 
+iter02_zad3	wykonawca	02	1795694518	1795695107	0	0.5023114	10	Niezależna kontrola i spisanie dowodu deg F >= 8 (bez przypadku (2,2,2)) 

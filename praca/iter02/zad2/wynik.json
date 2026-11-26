@@ -1,0 +1,7 @@
+{"status":"bez_rozstrzygniecia",
+"podsumowanie":"Klasę (2,2,2) w postaci F = α∘T_y(f3)∘T_x(g)∘T_y(f1)∘β zredukowano do układu (A),(B) z zadania i podzielono na 4 przypadki postaci l, n. W trzech przypadkach (l=x+sy,n=y; l=y,n=x+ry; l=y,n=y) baza Gröbnera nad Q to [1], czyli brak rozwiązań nawet nad C. Przypadek ogólny l=x+sy, n=μ(x+ry) nie skończył się w 300 s — pozostaje otwarty. Ograniczenie dolne 9 NIE jest więc wykazane.",
+"najlepszy_stopien":null,
+"twierdzenia":[
+{"tresc":"Brak automorfizmów postaci α∘T_y(f3)∘T_x(g)∘T_y(f1)∘β (deg f1=deg g=deg f3=2) z F(p_i)=q_i nad C w przypadkach, gdy l=β₁ jest proporcjonalne (z dokładnością do stałej) do y lub n=(α⁻¹)₁ jest proporcjonalne do y.","etykieta":"OBLICZENIOWE","uzasadnienie":"Baza Gröbnera (Sage/Singular, degrevlex) układu (A),(B) + warunek w·μ·g2·h2·detβ·detα−1 jest równa [1] w przypadkach ly, yl, yy. Normalizacje opisane w notatkach.md (część z nich wymaga sprawdzenia przez następną iterację).","pliki":["skrypty/k222.sage"]},
+{"tresc":"Przypadek l=x+sy, n=μ(x+ry) nierozstrzygnięty (timeout 300 s).","etykieta":"HIPOTEZA","uzasadnienie":"Brak wyniku obliczenia.","pliki":["skrypty/k222.sage"]}
+]}

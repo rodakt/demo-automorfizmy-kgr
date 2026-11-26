@@ -1,0 +1,10 @@
+{"status": "dowod",
+ "podsumowanie": "Niezależnie sprawdzono i spisano (notatki.md) łańcuch dowodu deg F >= 8: Jung–van der Kulk (nad dowolnym ciałem) + lemat o stopniu słowa zredukowanego, wykluczenie słów długości 0 i 1 przez brak afinicznych zależności l(p_i)=l'(q_i), wykluczenie czynników stopnia <= 2 w słowach długości 2 przez wyznacznik -1296(a²+ab+b²). Własny skrypt sympy odtworzył oba obliczenia; st4.sage i st6.sage dały identyczne wyniki. Błędów nie znaleziono. Do 'minimum = 9' brakuje tylko wykluczenia multistopnia (2,2,2).",
+ "najlepszy_stopien": null,
+ "twierdzenia": [
+  {"tresc": "Nie istnieją niestałe formy afiniczne l, l' z l(p_i) = l'(q_i), i=1..6 (rząd macierzy [x,y,1,-qx,-qy] = 5).", "etykieta": "OBLICZENIOWE", "uzasadnienie": "Rachunek dokładny nad Q, zgodny z iter01.", "pliki": ["skrypty/kontrola.py", "tmp/kontrola_wynik.txt"]},
+  {"tresc": "Wyznacznik macierzy [(ax+by)², x, y, 1, -qx, -qy] na danych punktach = -1296(a²+ab+b²) (oraz to samo po zamianie p<->q); niezerowy dla (a,b) != 0.", "etykieta": "OBLICZENIOWE", "uzasadnienie": "sympy, dokładnie; zgodne z iter01/zad2/st6.sage.", "pliki": ["skrypty/kontrola.py", "tmp/kontrola_wynik.txt"]},
+  {"tresc": "Każdy automorfizm wielomianowy F płaszczyzny nad Q z F(p_i)=q_i ma deg F >= 8; multistopnie stopnia 8 to dokładnie (8),(2,4),(4,2),(2,2,2), z czego pierwsze trzy są wykluczone.", "etykieta": "UDOWODNIONE", "uzasadnienie": "notatki.md, kroki 1–5; zakłada twierdzenia literaturowe Jung 1942 / van der Kulk 1953 (struktura Aut k[x,y] nad dowolnym ciałem) i lemat o stopniu (Friedland–Milnor 1989, dowód działa nad dowolnym ciałem) oraz obliczenia powyżej.", "pliki": ["notatki.md", "skrypty/kontrola.py"]},
+  {"tresc": "Stary wynik Gröbnera dla (2,2),(2,3),(3,2) (iter01/zad1/st4.sage, st6.sage) odtwarza się identycznie.", "etykieta": "OBLICZENIOWE", "uzasadnienie": "Ponowne uruchomienie, diff z zapisanymi wynikami pusty.", "pliki": ["tmp/st4_rerun.txt", "tmp/st6_rerun.txt"]},
+  {"tresc": "Najniższy możliwy stopień to 9 (wymaga wykluczenia (2,2,2)).", "etykieta": "HIPOTEZA", "uzasadnienie": "Stopień 9 ZWERYFIKOWANY przez innych; (2,2,2) nie zbadane.", "pliki": []}
+ ]}

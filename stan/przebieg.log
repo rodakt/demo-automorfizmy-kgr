@@ -15,3 +15,15 @@ Zaakceptowane: 1, odrzucone: 0, najlepszy stopień: 25
 OK  praca/iter01/zad2/rozwiazanie_st9.json stopień=9 
 Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
 [12:59:37] najlepszy zweryfikowany stopień: 9
+[12:59:48] == iteracja 02: planowanie
+[13:01:58] agent iter02_planista zakończony (kod 0, koszt 0.550912 USD)
+[13:01:58] == iteracja 02: 3 wykonawców po 12 min
+[13:01:58] start iter02_zad1: Konstrukcja stopnia 8: przeszukanie (2,2,2) redukcją liniową po formach l, n
+[13:01:58] start iter02_zad2: Rozstrzygnięcie symboliczne klasy (2,2,2): brak rozwiązań nad Q czy stopień 8?
+[13:01:58] start iter02_zad3: Niezależna kontrola i spisanie dowodu deg F >= 8 (bez przypadku (2,2,2))
+[13:07:26] agent iter02_zad1 zakończony (kod 0, koszt 0.5188964 USD)
+[13:11:47] agent iter02_zad2 zakończony (kod 0, koszt 0.3284224 USD)
+[13:11:47] agent iter02_zad3 zakończony (kod 0, koszt 0.5023114 USD)
+[13:11:47] == iteracja 02: weryfikacja
+Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
+[13:11:48] najlepszy zweryfikowany stopień: 9
