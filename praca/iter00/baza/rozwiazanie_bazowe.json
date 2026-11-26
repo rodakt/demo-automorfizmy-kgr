@@ -1,0 +1,51 @@
+{
+ "autor": "konstrukcja bazowa (skrypt przygotowany przed eksperymentem)",
+ "opis": "Złożenie dwóch odwzorowań trójkątnych stopni 5 i 5 z interpolacji Lagrange'a, otoczone ścinaniami; stopień nie przekracza (m-1)^2 = 25.",
+ "postac": "slowo",
+ "czynniki": [
+  {
+   "typ": "afiniczne",
+   "A": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "t": [
+    0,
+    0
+   ]
+  },
+  {
+   "typ": "trojkatne",
+   "zmienia": "y",
+   "f": "1373*x**5/356400 - 1589*x**4/118800 - 11767*x**3/32400 + 15401*x**2/13200 + 1546*x/495 - 7609/1100"
+  },
+  {
+   "typ": "trojkatne",
+   "zmienia": "x",
+   "f": "-1373*y**5/356400 + 1589*y**4/118800 + 11767*y**3/32400 - 15401*y**2/13200 - 1546*y/495 + 7609/1100"
+  },
+  {
+   "typ": "afiniczne",
+   "A": [
+    [
+     1,
+     0
+    ],
+    [
+     -2,
+     1
+    ]
+   ],
+   "t": [
+    0,
+    0
+   ]
+  }
+ ]
+}

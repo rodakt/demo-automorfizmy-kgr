@@ -1,0 +1,5 @@
+{
+  "opis": "Dwa trójkąty, wewnętrzny jednokładny do zewnętrznego (skala 1/3, środek 0). Zewnętrzny: (3,0)->(0,3)->(-3,-3)->(3,0) (przeciwnie do ruchu wskazówek zegara); wewnętrzny: (1,0)->(-1,-1)->(0,1)->(1,0) (zgodnie z ruchem wskazówek zegara).",
+  "punkty_p": [["3", "0"], ["0", "3"], ["-3", "-3"], ["1", "0"], ["-1", "-1"], ["0", "1"]],
+  "punkty_q": [["0", "3"], ["-3", "-3"], ["3", "0"], ["-1", "-1"], ["0", "1"], ["1", "0"]]
+}
