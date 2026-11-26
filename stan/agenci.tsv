@@ -6,3 +6,7 @@ iter02_planista	planista	02	1795694388	1795694518	0	0.550912	6	planowanie
 iter02_zad1	wykonawca	02	1795694518	1795694846	0	0.5188964	11	Konstrukcja stopnia 8: przeszukanie (2,2,2) redukcją liniową po formach l, n 
 iter02_zad2	wykonawca	02	1795694518	1795695107	0	0.3284224	6	Rozstrzygnięcie symboliczne klasy (2,2,2): brak rozwiązań nad Q czy stopień 8? 
 iter02_zad3	wykonawca	02	1795694518	1795695107	0	0.5023114	10	Niezależna kontrola i spisanie dowodu deg F >= 8 (bez przypadku (2,2,2)) 
+iter03_planista	planista	03	1795695118	1795695204	0	0.4391636000000001	7	planowanie 
+iter03_zad1	wykonawca	03	1795695204	1795695673	0	0.5776576	18	Przypadek ll klasy (2,2,2): eliminacja ręczna zmiennych liniowych i GB nad Q 
+iter03_zad2	wykonawca	03	1795695204	1795695673	0	0.7414208000000001	20	Przypadek ll klasy (2,2,2): GB modularny, włókna po r, punkty wymierne 
+iter03_zad3	wykonawca	03	1795695204	1795695673	0	0.6122159999999998	13	Kontrola redukcji (2,2,2) i normalizacji; powtórka ly/yl/yy bez normalizacji 

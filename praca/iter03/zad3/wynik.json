@@ -1,0 +1,47 @@
+{
+ "status": "wynik_negatywny",
+ "podsumowanie": "Sprawdzono redukcję słów multistopnia (2,2,2) do α∘T_y∘T_x∘T_y∘β (dowód poprawny) i normalizacje skryptu k222.sage (poprawne: skala n zostaje niewiadoma, usuwana jest tylko skala l). Bez normalizacji przypadki yl, yy dają bazę Gröbnera [1]; ly bez normalizacji nie skończył się w czasie (z normalizacjami: [1]). Do pełnego dowodu stopnia minimalnego 9 brakuje tylko przypadku ll.",
+ "najlepszy_stopien": 9,
+ "twierdzenia": [
+  {
+   "tresc": "Każde słowo zredukowane multistopnia (2,2,2) w Aff *_B J (nad Q) ma postać α∘T_y(f3)∘T_x(g)∘T_y(f1)∘β z α,β afinicznymi i deg f1=deg g=deg f3=2.",
+   "etykieta": "UDOWODNIONE",
+   "uzasadnienie": "Bruhat Aff=B⊔BσB, σJσ = T_x·D, wchłanianie elementów B do sąsiednich czynników; dowód w notatki.md (1). Opiera się na twierdzeniu Junga–van der Kulka (założenie literaturowe).",
+   "pliki": [
+    "notatki.md"
+   ]
+  },
+  {
+   "tresc": "Normalizacje skryptu iter02/zad2/k222.sage (l∈{x+sy,y}, l' bez stałej, f1=u²+a1u, n=μ(x+ry) lub μy bez stałej, μ niewiadoma) nie tracą ogólności.",
+   "etykieta": "UDOWODNIONE",
+   "uzasadnienie": "Swobody: jedno diagonalne D (4 parametry: skala/stała u i v) oraz translacja x między T_y(f3) i T_x(g); skala n i skala l są powiązane, skrypt usuwa tylko skalę l. Szkic w notatki.md (2).",
+   "pliki": [
+    "notatki.md"
+   ]
+  },
+  {
+   "tresc": "Przypadki yl i yy (l ∝ y) bez żadnych normalizacji (wszystkie stałe i skale jako niewiadome): baza Gröbnera = [1], brak rozwiązań nad C, więc i nad Q.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Sage/Singular, baza Gröbnera nad Q, tmp/out_yl.txt, tmp/out_yy.txt.",
+   "pliki": [
+    "skrypty/k222_pelne.sage"
+   ]
+  },
+  {
+   "tresc": "Przypadek ly bez normalizacji nie skończył się w limicie czasu; nadal obowiązuje wynik [1] z normalizacjami (iter02/zad2), którego normalizacje uznano za poprawne.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "timeout 240 s; ly z normalizacjami: iter02/zad2/tmp.",
+   "pliki": [
+    "skrypty/k222_pelne.sage"
+   ]
+  },
+  {
+   "tresc": "Łańcuch „brak (2,2,2) ⇒ każdy automorfizm spełniający warunki ma stopień ≥ 9” jest kompletny z wyjątkiem przypadku ll (l=x+sy, n=μ(x+ry)), modulo literaturowe JvdK.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Redukcja (1), normalizacje (2), przypadki ly/yl/yy wykluczone obliczeniowo; pozostałe multistopnie wykluczone w iter02/zad3. Brakuje tylko przypadku ll.",
+   "pliki": [
+    "notatki.md"
+   ]
+  }
+ ]
+}

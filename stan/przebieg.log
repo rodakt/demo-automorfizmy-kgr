@@ -27,3 +27,15 @@ Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
 [13:11:47] == iteracja 02: weryfikacja
 Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
 [13:11:48] najlepszy zweryfikowany stopień: 9
+[13:11:58] == iteracja 03: planowanie
+[13:13:24] agent iter03_planista zakończony (kod 0, koszt 0.4391636000000001 USD)
+[13:13:24] == iteracja 03: 3 wykonawców po 12 min
+[13:13:24] start iter03_zad1: Przypadek ll klasy (2,2,2): eliminacja ręczna zmiennych liniowych i GB nad Q
+[13:13:24] start iter03_zad2: Przypadek ll klasy (2,2,2): GB modularny, włókna po r, punkty wymierne
+[13:13:24] start iter03_zad3: Kontrola redukcji (2,2,2) i normalizacji; powtórka ly/yl/yy bez normalizacji
+[13:21:13] agent iter03_zad1 zakończony (kod 0, koszt 0.5776576 USD)
+[13:21:13] agent iter03_zad2 zakończony (kod 0, koszt 0.7414208000000001 USD)
+[13:21:13] agent iter03_zad3 zakończony (kod 0, koszt 0.6122159999999998 USD)
+[13:21:13] == iteracja 03: weryfikacja
+Zaakceptowane: 2, odrzucone: 0, najlepszy stopień: 9
+[13:21:14] najlepszy zweryfikowany stopień: 9

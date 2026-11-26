@@ -1,0 +1,50 @@
+{
+ "status": "bez_rozstrzygniecia",
+ "podsumowanie": "Przypadek ll klasy (2,2,2) nie został rozstrzygnięty w pełni: pełna baza Gröbnera nie skończyła się w ok. 200 s ani mod p (32003, 65521, 2^31-1), ani nad Q (std, slimgb, porządek blokowy, ciało Q(r)). Natomiast każde sprawdzone włókno z ustalonym r (48 wartości, s wolne) lub ustalonym s (6 wartości, r wolne) ma GB = [1] nad Q, liczone w ułamku sekundy. To silna przesłanka (HIPOTEZA), że klasa (2,2,2) jest pusta i stopień 8 jest nieosiągalny; nie znaleziono rozwiązania stopnia 8. Dodatkowo: generyczne włókno po r, tj. GB nad ciałem GF(p)(r) (s wolne), wynosi [1] dla p=32003 i p=65521 (ok. 10 s) — mod p rozwiązania mogłyby istnieć tylko dla skończenie wielu r; nad Q(r) obliczenie nie skończyło się w 180 s.",
+ "najlepszy_stopien": null,
+ "twierdzenia": [
+  {
+   "tresc": "Dla każdej z 121 par (s,r) ∈ {0,±1,±2,±1/2,±3,±1/3}^2 układ przypadku ll (równania (A),(B) z praca/iter02/zad2 i warunek niezdegenerowania) ma bazę Gröbnera [1] nad Q, więc nie ma rozwiązań nawet nad C.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Sage/Singular, GB nad QQ osobno dla każdego włókna; wynik w tmp/wlokna.txt.",
+   "pliki": [
+    "skrypty/ll_wlokna.sage"
+   ]
+  },
+  {
+   "tresc": "Dla r ∈ {0,1,-1,2,-1/2,1/3,5/7,-4/9} oraz 40 losowych ułamków r (lista w tmp/wlokna_r_losowe_lista.txt), przy wolnych s, μ i pozostałych parametrach, układ ll ma GB = [1] nad Q.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "skrypt z argumentem listy r; tmp/wlokna_r.txt, tmp/wlokna_r_losowe.txt. Nie wyklucza pozostałych wartości r.",
+   "pliki": [
+    "skrypty/ll_wlokna_r.sage"
+   ]
+  },
+  {
+   "tresc": "Dla s ∈ {0,1,-1,2,1/2,-3}, przy wolnym r, układ ll ma GB = [1] nad Q.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "tmp/wlokna_s.txt",
+   "pliki": [
+    "skrypty/ll_wlokna_s.sage"
+   ]
+  },
+  {
+   "tresc": "Baza Gröbnera układu ll nad ciałem GF(p)(r) (r parametrem, pozostałe zmienne, w tym s, wolne) wynosi [1] dla p = 32003 i p = 65521.",
+   "etykieta": "OBLICZENIOWE",
+   "uzasadnienie": "Rachunek modularny: dotyczy redukcji mod p, NIE jest dowodem nad Q; dla układu nad Q jest jedynie przesłanką (HIPOTEZA), że generyczne włókno nad Q(r) jest puste. tmp/frac_p.txt, tmp/frac_p65521.txt.",
+   "pliki": [
+    "skrypty/ll_frac_p.sage",
+    "skrypty/ll_frac_p65521.sage"
+   ]
+  },
+  {
+   "tresc": "Przypadek ll nie ma rozwiązań dla żadnego r (więc, przy redukcji z iter02/zad2, klasa (2,2,2) jest pusta i nie istnieje automorfizm stopnia 8 spełniający dane).",
+   "etykieta": "HIPOTEZA",
+   "uzasadnienie": "Wszystkie sprawdzone włókna puste; brak obliczenia pełnej GB (mod p też nie skończyło się w 200 s). Proponowana droga dowodu: GB nad Q(r) z certyfikatem 1 = Σ c_i f_i i analiza mianowników (notatki.md).",
+   "pliki": [
+    "skrypty/ll_mod.sage",
+    "skrypty/ll_frac.sage",
+    "skrypty/ll_blok.sage"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"status":"bez_rozstrzygniecia",
+ "podsumowanie":"Przypadku ll klasy (2,2,2) nie udało się rozstrzygnąć w ok. 12 minut. Układ (B) jest liniowy w 9 niewiadomych i ma rząd 6 nad Q(s,r,μ), a rząd spada tylko przy μ=0 lub r²+r+1=0 (brak takich r wymiernych). Podprzypadek r=0 nie ma rozwiązań nad C (GB=[1]). GB po podstawieniu parametryzacji (B) do (A) nie skończyła się w 230 s nad Q, a pełna GB mod 32003 nie skończyła się w ok. 120 s. Najlepszy ZWERYFIKOWANY stopień to nadal 9 (iter01/zad2).",
+ "najlepszy_stopien":9,
+ "twierdzenia":[
+  {"tresc":"W przypadku ll (l=x+sy, n=μ(x+ry)) liniowy układ (B) w (a,b,a1,h2,h1,h0,m1,m2,m0) ma rząd 6 dla wszystkich (s,r,μ) poza zbiorem V(μ)∪V(r²+r+1). Jego rozwiązania tworzą więc 3-parametrową rodzinę afiniczną.","etykieta":"OBLICZENIOWE","uzasadnienie":"Rozkład radykału ideału minorów 6×6 w Sage: (r²+r+1)∩(μ).","pliki":["skrypty/ll_elim.sage","tmp/ll_elim.out"]},
+  {"tresc":"W przypadku ll z r=0 układ (A),(B) z warunkiem niezdegenerowania nie ma rozwiązań nad C.","etykieta":"OBLICZENIOWE","uzasadnienie":"Baza Gröbnera [1] (Sage/Singular, nad Q).","pliki":["skrypty/ll_r0.sage","tmp/ll_r0.out"]},
+  {"tresc":"Przypadek ll dla r≠0, r²+r+1≠0 pozostaje otwarty, więc otwarte jest też istnienie automorfizmu stopnia 8.","etykieta":"HIPOTEZA","uzasadnienie":"Obliczenia przerwane timeoutem. Plan dalszej eliminacji opisano w notatki.md.","pliki":["notatki.md"]}
+ ]}
